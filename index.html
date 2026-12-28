@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#141414" />
+  <title>O'FRENCH TACOS — Fast-food français original</title>
+  <meta name="description" content="O'FRENCH TACOS : tacos croustillants, bases garnies de frites et sauce fromagère, crispy, snacks et menu O'Kids. Original depuis 2017." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#accueil" class="skip-link">Aller au contenu</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo" aria-label="O'FRENCH TACOS — Accueil">
+        <img class="logo-img" src="assets/ofrench-logo.png" alt="O'FRENCH TACOS" />
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#menu">Le Menu</a></li>
+          <li><a href="#apropos">À Propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+212779151908" class="btn btn-primary">Appeler</a>
+        <a href="https://wa.me/212779151908?text=Bonjour%20O%27FRENCH%20TACOS" target="_blank" class="btn btn-outline">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="accueil" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Fast-food français · Depuis 2017</span>
+        <h1>Des tacos au goût <span class="accent">français</span> original</h1>
+        <p>Bases garnies de frites, sauce fromagère signature, viandes croustillantes : le vrai fast-food avec une touche française.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Voir le menu</a>
+          <a href="https://wa.me/212779151908?text=Bonjour%20O%27FRENCH%20TACOS" target="_blank" class="btn btn-outline">Commander</a>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img class="logo-img big" src="assets/ofrench-logo.png" alt="O'FRENCH TACOS" />
+      </div>
+    </div>
+  </section>
+
+  <div class="promo">Complétez votre menu pour seulement <strong>10 DH</strong> !</div>
+
+  <section id="menu" class="menu section">
+    <div class="container">
+      <div class="section-head reveal reveal-1">
+        <h2 class="section-title">Le Menu<span class="dot">.</span></h2>
+        <p>Tacos, crispy, snacks et menu O'Kids — garnis de frites et de notre sauce fromagère signature.</p>
+      </div>
+      <div class="filters reveal reveal-2">
+        <button type="button" class="filter active" data-filter="all">Tout</button>
+        <button type="button" class="filter" data-filter="tacos">Tacos</button>
+        <button type="button" class="filter" data-filter="crispy">Crispy</button>
+        <button type="button" class="filter" data-filter="snacks">Snacks</button>
+        <button type="button" class="filter" data-filter="kids">O'Kids</button>
+      </div>
+      <div class="menu-grid" id="menu-grid">
+        <article class="card card--featured reveal" data-category="tacos">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/tacos-crispy.png" alt="Tacos Crispy" />
+            <span class="price">29 DH</span>
+            <span class="ribbon">Best-Seller 2025</span>
+          </div>
+          <div class="card-body">
+            <h3>Tacos Crispy</h3>
+            <p>Notre best-seller : le tacos croustillant garni de frites, poulet et sauce fromagère. Servit avec frites.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="tacos">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/base.png" alt="Base Tacos" />
+            <span class="price">dès 34 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Base Tacos</h3>
+            <p>Toutes nos bases sont garnies de frites + sauce fromagère. Normal (1 viande) 34 DH · Double (2 viandes) 44 DH · Triple (3) 64 DH · Maxi (4) 74 DH · Double Maxi (5) 94 DH.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/panini-crispy.png" alt="Panini Crispy" />
+            <span class="price">26 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Panini Crispy</h3>
+            <p>Panini doré et croustillant, garni de poulet. Servit avec frites.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/sandwich-crispy.png" alt="Sandwich Crispy" />
+            <span class="price">29 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Sandwich Crispy</h3>
+            <p>Le sandwich qui craque, garni de poulet croustillant. Servit avec frites.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/twister-wrap.png" alt="Twister Wrap" />
+            <span class="price">26 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Twister Wrap</h3>
+            <p>Le wrap twisté à tomber, garni et ultra-croustillant.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/dino-crispy.png" alt="Dino Crispy" />
+            <span class="price">33 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Dino Crispy</h3>
+            <p>Le dino garni de poulet croustillant. Servit avec frites.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/chicken-crispy.png" alt="Chicken Crispy" />
+            <span class="price">35 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Chicken Crispy</h3>
+            <p>Poulet ultra-croustillant, sauce au choix. Servit avec frites.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/bon-chicken.png" alt="Bon Chicken" />
+            <span class="price">45 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Bon Chicken</h3>
+            <p>Notre poulet le plus généreux, pour les grosses faims. Servit avec frites.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/crispy-chicken-fromage.png" alt="Crispy Chicken Fromage" />
+            <span class="price">37 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Crispy Chicken Fromage</h3>
+            <p>Poulet croustillant nappé de notre sauce fromagère fondante.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="crispy">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/salade-chicken.png" alt="Salade Chicken" />
+            <span class="price">28 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Salade Chicken</h3>
+            <p>Salade fraîche garnie de poulet croustillant, pour les envieux de légèreté.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="snacks">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/camembert.png" alt="Camembert Croque" />
+            <span class="price">24 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Camembert Croque</h3>
+            <p>Camembert caramélisé au croque, gourmand à souhait.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="snacks">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/nuggets.png" alt="Nuggets" />
+            <span class="price">24 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Nuggets</h3>
+            <p>Nuggets dorés et moelleux, sauce au choix.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="snacks">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/chilli-cheese.png" alt="Chilli Cheese" />
+            <span class="price">24 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Chilli Cheese</h3>
+            <p>Chili cheese croustillant, relevé et bien fromager.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="snacks">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/mozza-sticks.png" alt="Mozza Sticks" />
+            <span class="price">24 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Mozza Sticks</h3>
+            <p>Bâtons de mozzarella dorés au cœur fondant.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="snacks">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/tenders.png" alt="Tenders" />
+            <span class="price">19 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Tenders</h3>
+            <p>Tenders de poulet croustillants, à croquer.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="snacks">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/frites.png" alt="Frites" />
+            <span class="price">10 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>Frites</h3>
+            <p>Nos frites signature, dorées et croustillantes.</p>
+          </div>
+        </article>
+        <article class="card card--featured reveal" data-category="snacks">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/frites-fromage.png" alt="Frites Fromage XL" />
+            <span class="price">15 DH</span>
+            <span class="ribbon">XL</span>
+          </div>
+          <div class="card-body">
+            <h3>Frites Fromage XL</h3>
+            <p>Le XL qui a fait le buzz : frites nappées de notre sauce fromagère.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="kids">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/okids-tacos.png" alt="O'Kids Tacos" />
+            <span class="price">34 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>O'Kids Tacos</h3>
+            <p>Le tacos des enfants + boisson Capri-Sun. Le combo préféré des petits.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="kids">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/okids-burger.png" alt="O'Kids Burger" />
+            <span class="price">34 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>O'Kids Burger</h3>
+            <p>Le burger des enfants + boisson Capri-Sun.</p>
+          </div>
+        </article>
+        <article class="card reveal" data-category="kids">
+          <div class="card-img">
+            <img class="food-img" src="assets/cards/okids-nuggets.png" alt="O'Kids Nuggets" />
+            <span class="price">34 DH</span>
+          </div>
+          <div class="card-body">
+            <h3>O'Kids Nuggets</h3>
+            <p>Nuggets des enfants + boisson Capri-Sun.</p>
+          </div>
+        </article>
+      </div>
+      <div class="sauces-note reveal">
+        <h3>8 sauces au choix</h3>
+        <p>Algérienne · Andalouse · Mayonnaise · Barbecue · Cheezy-Easy · Samouraï · Bigy Burger · Ketchup</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="apropos" class="about section">
+    <div class="container about-grid">
+      <div class="about-text reveal reveal-1">
+        <h2 class="section-title">À Propos<span class="dot">.</span></h2>
+        <p>
+          Depuis 2017, O'FRENCH TACOS réinvente le fast-food avec une touche française :
+          bases garnies de frites, sauce fromagère signature et choix de viandes croustillantes.
+          Du tacos best-seller au menu O'Kids, on aime les bons produits, le croustillant
+          et les sauces généreuses.
+        </p>
+        <div class="stats">
+          <div class="stat"><span class="stat-num">2017</span><span class="stat-label">Notre fondation</span></div>
+          <div class="stat"><span class="stat-num">8</span><span class="stat-label">Sauces au choix</span></div>
+          <div class="stat"><span class="stat-num">5</span><span class="stat-label">Bases au choix</span></div>
+        </div>
+      </div>
+      <div class="about-logo-box reveal reveal-2">
+        <img src="assets/ofrench-logo.png" alt="O'FRENCH TACOS" />
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section">
+    <div class="container contact-grid">
+      <div class="contact-form reveal reveal-1">
+        <h2 class="section-title">Réserver une table<span class="dot">.</span></h2>
+        <form id="reserve-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="reserve-name">Nom complet</label>
+              <input type="text" id="reserve-name" name="name" required />
+            </div>
+            <div class="field">
+              <label for="reserve-phone">Téléphone</label>
+              <input type="tel" id="reserve-phone" name="phone" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="reserve-date">Date</label>
+              <input type="date" id="reserve-date" name="date" required />
+            </div>
+            <div class="field">
+              <label for="reserve-time">Heure</label>
+              <input type="time" id="reserve-time" name="time" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="reserve-guests">Convives</label>
+              <select id="reserve-guests" name="guests">
+                <option value="1">1 personne</option>
+                <option value="2">2 personnes</option>
+                <option value="3">3 personnes</option>
+                <option value="4">4 personnes</option>
+                <option value="5">5 personnes ou plus</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="reserve-message">Note (facultatif)</label>
+              <input type="text" id="reserve-message" name="message" placeholder="Allergies, occasion spéciale..." />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Envoyer ma réservation</button>
+        </form>
+      </div>
+      <div class="contact-info reveal reveal-2">
+        <h2 class="section-title">Contact<span class="dot">.</span></h2>
+        <div class="info-item">
+          <span class="label">Téléphone</span>
+          <span class="value"><a href="tel:+212779151908">+212 779 151 908</a></span>
+        </div>
+        <div class="info-item">
+          <span class="label">WhatsApp</span>
+          <span class="value"><a href="https://wa.me/212779151908?text=Bonjour%20O%27FRENCH%20TACOS" target="_blank">Ouvrir WhatsApp</a></span>
+        </div>
+        <div class="info-item">
+          <span class="label">Localisation</span>
+          <span class="value"><a href="https://maps.app.goo.gl/3fhjMXzyU1TfrU3XA?g_st=ic" target="_blank">Ouvrir Google Maps</a></span>
+        </div>
+        <div class="info-item">
+          <span class="label">Horaires</span>
+          <span class="value">Ouvert 7j/7 · 12h00 – 23h00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="fab-group">
+    <a href="https://wa.me/212779151908?text=Bonjour%20O%27FRENCH%20TACOS" target="_blank" class="fab fab-wa" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.351.446-.523.149-.173.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.182-.008-.386-.01-.59-.01-.204 0-.542.075-.822.398-.273.323-1.04 1.073-1.04 2.604 0 1.531 1.118 3.002 1.267 3.175.149.173 2.103 3.176 5.071 4.46.711.309 1.266.497 1.704.635.72.23 1.36.196 1.88.109.581-.095 1.782-.731 2.03-1.437.247-.706.247-1.306.173-1.431-.075-.125-.273-.199-.57-.348z"/><path d="M12.05 2C6.69 2 2.32 6.36 2.32 11.72c0 1.71.45 3.38 1.3 4.86L2 22l5.55-1.42a9.9 9.9 0 0 0 4.5 1.12c5.36 0 9.73-4.36 9.73-9.72 0-2.6-1.01-5.04-2.83-6.87A9.66 9.66 0 0 0 12.05 2z"/></svg>
+    </a>
+    <a href="tel:+212779151908" class="fab fab-tel" aria-label="Appeler le restaurant">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.9 15.9 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.94 21 3 13.06 3 3.5c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#accueil" class="logo" aria-label="O'FRENCH TACOS">
+          <img class="logo-img" src="assets/ofrench-logo.png" alt="O'FRENCH TACOS" />
+        </a>
+        <p class="footer-desc">Tacos &amp; fast-food au goût français, original depuis 2017.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Le Menu</h4>
+          <ul>
+            <li><a href="#menu">Tacos</a></li>
+            <li><a href="#menu">Crispy</a></li>
+            <li><a href="#menu">Snacks</a></li>
+            <li><a href="#menu">O'Kids</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Infos</h4>
+          <ul>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact">Réserver</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container copy-bar">
+      &copy; 2026 O'FRENCH TACOS. Tous droits réservés.
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
